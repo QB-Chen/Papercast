@@ -10,6 +10,8 @@ Built for [Kiroween 2026](https://kiroween2026.devpost.com/) using Kiro IDE with
 
 ## Demo
 
+▶️ **[Watch the 3-minute demo video](assets/demo/papercast-demo.mp4)** — pipeline run, Kiro specs/steering/hooks, and sample output.
+
 **DeepSeek-V4.1-Flash** (arXiv 2609.19969)
 
 | | Chinese | English |
